@@ -11,7 +11,7 @@ public class Cart {
     }
     public void showCart() {
         if (items.isEmpty()) {
-            System.out.println("Корзина пуста.");
+            System.out.println("Cart is empty.");
         } else {
             for (Product p : items) {
                 System.out.println(p);
